@@ -11,7 +11,7 @@ export default function Home() {
         <Link href={"/about"}><li>About</li></Link>
         <Link href={"/contact"}><li>Contact</li></Link>
       </ul>
-      <button className="rounded w-3 h-3.5 bg-white" onClick={()=>{router.push('/about')}}></button>
+      
 
     </div>
   );
