@@ -1,9 +1,9 @@
-import { NextRequest, NextResponse } from "next/server";
+// import { NextRequest, NextResponse } from "next/server";
 
-export async function GET(){
-    return NextResponse.json({message:'User data is fetched'})
-}
-export async function POST(request:NextRequest){
-    let {name,age} = await request.json()
-    return NextResponse.json({name,age})
-}
+// export async function GET(){
+//     return NextResponse.json({message:'User data is fetched'})
+// }
+// export async function POST(request:NextRequest){
+//     let {name,age} = await request.json()
+//     return NextResponse.json({name,age})
+// }
