@@ -1,16 +1,15 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 import { Router,Routes,Outlet } from 'react-router-dom'
+import usercontextprovider from './context/UserContextProvider'
 function App() {
   
 
   return (
-    <>
+    <usercontextprovider>
+    
       <h1>React with chai and share is important</h1>
-    </>
+    </usercontextprovider>
   )
 }
 
