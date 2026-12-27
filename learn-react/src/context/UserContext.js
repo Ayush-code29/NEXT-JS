@@ -1,3 +1,5 @@
-import React from "react";
-const usercontext = React.createContext()
-export default usercontext
+import { createContext } from "react";
+
+const UserContext = createContext();
+
+export default UserContext;

@@ -1,16 +1,24 @@
-import { useState } from 'react'
-import './App.css'
-import { Router,Routes,Outlet } from 'react-router-dom'
-import usercontextprovider from './context/UserContextProvider'
-function App() {
-  
 
-  return (
-    <usercontextprovider>
-    
-      <h1>React with chai and share is important</h1>
-    </usercontextprovider>
-  )
+import './App.css'
+
+import UserContextProvider from './context/UserContextProvider'
+import Login from './components/Login'
+import Profile from './components/Profile'
+
+function App() {
+    return (
+        <UserContextProvider>
+            <div>
+                <h1>React with Chai and Share</h1>
+
+                <Login />
+
+                <hr />
+
+                <Profile />
+            </div>
+        </UserContextProvider>
+    )
 }
 
 export default App
