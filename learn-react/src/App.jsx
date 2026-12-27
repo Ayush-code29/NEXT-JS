@@ -5,7 +5,7 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import { Router,Routes,Outlet } from 'react-router-dom'
 function App() {
-  const [count, setCount] = useState(0)
+  
 
   return (
     <>
