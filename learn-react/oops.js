@@ -11,3 +11,5 @@
 // obj["class"] = 50;
 // obj["name"] = "Ayush"
 // console.log(obj)
+
+//3.Factory Function:-> function ki help se multiple objects banana
