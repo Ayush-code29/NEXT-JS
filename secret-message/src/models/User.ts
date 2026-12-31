@@ -61,3 +61,6 @@ const userschema:Schema<User> = new Schema({
     },
     message:[Messageschema]
 },{timestamps:true})
+
+const usermodel = (mongoose.models.User as mongoose.Model<User>) || (mongoose.model<User>("User",userschema))
+export default usermodel
